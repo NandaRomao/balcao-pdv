@@ -1,6 +1,6 @@
 # Balcão PDV
 
-Sistema de ponto de venda para comércio de pequeno e médio porte, desenvolvido pela **Mokshyaa Soluções**.
+Sistema de ponto de venda para comércio de pequeno e médio porte, desenvolvido por **Fernanda Romão**.
 
 Offline-first, personalizável e extensível — feito para funcionar de verdade no dia a dia do comércio de bairro.
 
@@ -218,4 +218,4 @@ Desenvolvido por **Fernanda Romão**
 
 ---
 
-*Balcão PDV — Mokshyaa Soluções*
+*Balcão PDV — Fernanda Romão*
